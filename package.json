@@ -1,0 +1,18 @@
+{
+  "name": "example-frontend",
+  "version": "1.0.0",
+  "description": "Example React frontend app for dependency analysis",
+  "dependencies": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "axios": "0.27.2",
+    "zod": "3.20.6",
+    "lodash": "4.17.19",
+    "dayjs": "1.11.7",
+    "chalk": "4.1.2"
+  },
+  "devDependencies": {
+    "typescript": "4.9.5",
+    "jest": "29.3.1"
+  }
+}
